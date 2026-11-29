@@ -102,7 +102,7 @@ The estimated coefficients represent conditional associations rather than causal
 
 ## 5. Tools and Data Availability
 
-Tools: Python, Microsoft Excel, LSEG Workspace.
+Tools: Python, Microsoft Excel, LSEG Workspace, R.
 
 The underlying firm-level financial data were obtained through LSEG Workspace and are not publicly redistributed in this repository.
 
